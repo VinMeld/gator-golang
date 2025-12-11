@@ -1,0 +1,4 @@
+{
+    "db_url": "postgres://example.com",
+    "current_user_name": ""
+}
